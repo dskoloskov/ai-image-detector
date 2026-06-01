@@ -23,7 +23,7 @@
 
 ```bash
 # 1. Склонируйте репозиторий:
-git clone [https://github.com/dskoloskov/ai-image-detector.git](https://github.com/dskoloskov/ai-image-detector.git)
+git clone https://github.com/dskoloskov/ai-image-detector.git
 
 # 2. Перейдите в папку проекта:
 cd ai-image-detector
